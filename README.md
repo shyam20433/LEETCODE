@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0997-find-the-town-judge](https://github.com/shyam20433/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1089-duplicate-zeros](https://github.com/shyam20433/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1169-invalid-transactions](https://github.com/shyam20433/LEETCODE/tree/master/1169-invalid-transactions) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/shyam20433/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/shyam20433/LEETCODE/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shyam20433/LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0929-unique-email-addresses](https://github.com/shyam20433/LEETCODE/tree/master/0929-unique-email-addresses) |
 | [0997-find-the-town-judge](https://github.com/shyam20433/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1169-invalid-transactions](https://github.com/shyam20433/LEETCODE/tree/master/1169-invalid-transactions) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/shyam20433/LEETCODE/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/shyam20433/LEETCODE/tree/master/1805-number-of-different-integers-in-a-string) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shyam20433/LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shyam20433/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Bidirectional Search
@@ -256,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0495-teemo-attacking](https://github.com/shyam20433/LEETCODE/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/shyam20433/LEETCODE/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
+| [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shyam20433/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/shyam20433/LEETCODE/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/shyam20433/LEETCODE/tree/master/3360-stone-removal-game) |
