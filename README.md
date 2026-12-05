@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
 | [0888-fair-candy-swap](https://github.com/shyam20433/LEETCODE/tree/master/0888-fair-candy-swap) |
 | [0929-unique-email-addresses](https://github.com/shyam20433/LEETCODE/tree/master/0929-unique-email-addresses) |
+| [0983-minimum-cost-for-tickets](https://github.com/shyam20433/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
 | [0997-find-the-town-judge](https://github.com/shyam20433/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1089-duplicate-zeros](https://github.com/shyam20433/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1169-invalid-transactions](https://github.com/shyam20433/LEETCODE/tree/master/1169-invalid-transactions) |
@@ -178,6 +179,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0213-house-robber-ii](https://github.com/shyam20433/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/shyam20433/LEETCODE/tree/master/0647-palindromic-substrings) |
+| [0983-minimum-cost-for-tickets](https://github.com/shyam20433/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shyam20433/LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shyam20433/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Quicksort
