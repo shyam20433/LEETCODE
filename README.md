@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shyam20433/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/shyam20433/LEETCODE/tree/master/0066-plus-one) |
+| [0068-text-justification](https://github.com/shyam20433/LEETCODE/tree/master/0068-text-justification) |
 | [0135-candy](https://github.com/shyam20433/LEETCODE/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/shyam20433/LEETCODE/tree/master/0139-word-break) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0012-integer-to-roman](https://github.com/shyam20433/LEETCODE/tree/master/0012-integer-to-roman) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shyam20433/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0068-text-justification](https://github.com/shyam20433/LEETCODE/tree/master/0068-text-justification) |
 | [0076-minimum-window-substring](https://github.com/shyam20433/LEETCODE/tree/master/0076-minimum-window-substring) |
 | [0091-decode-ways](https://github.com/shyam20433/LEETCODE/tree/master/0091-decode-ways) |
 | [0127-word-ladder](https://github.com/shyam20433/LEETCODE/tree/master/0127-word-ladder) |
@@ -299,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0068-text-justification](https://github.com/shyam20433/LEETCODE/tree/master/0068-text-justification) |
 | [0495-teemo-attacking](https://github.com/shyam20433/LEETCODE/tree/master/0495-teemo-attacking) |
 | [0682-baseball-game](https://github.com/shyam20433/LEETCODE/tree/master/0682-baseball-game) |
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
