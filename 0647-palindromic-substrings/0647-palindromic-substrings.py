@@ -7,8 +7,8 @@ class Solution:
                 count+=1
                 left-=1
                 right+=1
-            
         for i in range(len(s)):
             check(i,i)
             check(i,i+1)
         return count
+        
