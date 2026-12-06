@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shyam20433/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shyam20433/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shyam20433/LEETCODE/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/shyam20433/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/shyam20433/LEETCODE/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
@@ -184,6 +185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/shyam20433/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/shyam20433/LEETCODE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0173-binary-search-tree-iterator](https://github.com/shyam20433/LEETCODE/tree/master/0173-binary-search-tree-iterator) |
@@ -324,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0456-132-pattern](https://github.com/shyam20433/LEETCODE/tree/master/0456-132-pattern) |
 ## Ordered Set
 |  |
@@ -337,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shyam20433/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shyam20433/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shyam20433/LEETCODE/tree/master/0018-4sum) |
+| [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shyam20433/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0392-is-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0392-is-subsequence) |
 | [0647-palindromic-substrings](https://github.com/shyam20433/LEETCODE/tree/master/0647-palindromic-substrings) |
