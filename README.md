@@ -225,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0589-n-ary-tree-preorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0589-n-ary-tree-preorder-traversal) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [1202-smallest-string-with-swaps](https://github.com/shyam20433/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shyam20433/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shyam20433/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## String Matching
@@ -250,11 +251,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/shyam20433/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0433-minimum-genetic-mutation](https://github.com/shyam20433/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [1202-smallest-string-with-swaps](https://github.com/shyam20433/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shyam20433/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Union-Find
 |  |
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/shyam20433/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shyam20433/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Matrix
 |  |
@@ -390,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0997-find-the-town-judge](https://github.com/shyam20433/LEETCODE/tree/master/0997-find-the-town-judge) |
+| [1971-find-if-path-exists-in-graph](https://github.com/shyam20433/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shyam20433/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 ## Enumeration
 |  |
