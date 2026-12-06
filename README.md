@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/shyam20433/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shyam20433/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shyam20433/LEETCODE/tree/master/0018-4sum) |
+| [0053-maximum-subarray](https://github.com/shyam20433/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0056-merge-intervals](https://github.com/shyam20433/LEETCODE/tree/master/0056-merge-intervals) |
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0066-plus-one](https://github.com/shyam20433/LEETCODE/tree/master/0066-plus-one) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shyam20433/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/shyam20433/LEETCODE/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0070-climbing-stairs](https://github.com/shyam20433/LEETCODE/tree/master/0070-climbing-stairs) |
@@ -376,6 +378,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/shyam20433/LEETCODE/tree/master/0053-maximum-subarray) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/shyam20433/LEETCODE/tree/master/0315-count-of-smaller-numbers-after-self) |
 ## Merge Sort
 |  |
