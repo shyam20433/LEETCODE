@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/shyam20433/LEETCODE/tree/master/0888-fair-candy-swap) |
 | [0929-unique-email-addresses](https://github.com/shyam20433/LEETCODE/tree/master/0929-unique-email-addresses) |
 | [0983-minimum-cost-for-tickets](https://github.com/shyam20433/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
+| [0994-rotting-oranges](https://github.com/shyam20433/LEETCODE/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/shyam20433/LEETCODE/tree/master/0997-find-the-town-judge) |
 | [1089-duplicate-zeros](https://github.com/shyam20433/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1169-invalid-transactions](https://github.com/shyam20433/LEETCODE/tree/master/1169-invalid-transactions) |
@@ -286,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/shyam20433/LEETCODE/tree/master/0127-word-ladder) |
 | [0404-sum-of-left-leaves](https://github.com/shyam20433/LEETCODE/tree/master/0404-sum-of-left-leaves) |
 | [0433-minimum-genetic-mutation](https://github.com/shyam20433/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
+| [0994-rotting-oranges](https://github.com/shyam20433/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1202-smallest-string-with-swaps](https://github.com/shyam20433/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1971-find-if-path-exists-in-graph](https://github.com/shyam20433/LEETCODE/tree/master/1971-find-if-path-exists-in-graph) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -301,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0063-unique-paths-ii](https://github.com/shyam20433/LEETCODE/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/shyam20433/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
+| [0994-rotting-oranges](https://github.com/shyam20433/LEETCODE/tree/master/0994-rotting-oranges) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/shyam20433/LEETCODE/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shyam20433/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
