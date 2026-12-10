@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0064-minimum-path-sum](https://github.com/shyam20433/LEETCODE/tree/master/0064-minimum-path-sum) |
 | [0066-plus-one](https://github.com/shyam20433/LEETCODE/tree/master/0066-plus-one) |
 | [0068-text-justification](https://github.com/shyam20433/LEETCODE/tree/master/0068-text-justification) |
+| [0084-largest-rectangle-in-histogram](https://github.com/shyam20433/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0135-candy](https://github.com/shyam20433/LEETCODE/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/shyam20433/LEETCODE/tree/master/0139-word-break) |
@@ -343,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0032-longest-valid-parentheses](https://github.com/shyam20433/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/shyam20433/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/shyam20433/LEETCODE/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/shyam20433/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
@@ -360,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shyam20433/LEETCODE/tree/master/0042-trapping-rain-water) |
+| [0084-largest-rectangle-in-histogram](https://github.com/shyam20433/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 | [0456-132-pattern](https://github.com/shyam20433/LEETCODE/tree/master/0456-132-pattern) |
 ## Ordered Set
 |  |
@@ -504,4 +507,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0143-reorder-list](https://github.com/shyam20433/LEETCODE/tree/master/0143-reorder-list) |
 | [0394-decode-string](https://github.com/shyam20433/LEETCODE/tree/master/0394-decode-string) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/shyam20433/LEETCODE/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
