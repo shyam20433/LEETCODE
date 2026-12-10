@@ -121,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/shyam20433/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/shyam20433/LEETCODE/tree/master/0204-count-primes) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shyam20433/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/shyam20433/LEETCODE/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/shyam20433/LEETCODE/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/shyam20433/LEETCODE/tree/master/3222-find-the-winning-player-in-coin-game) |
@@ -216,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/shyam20433/LEETCODE/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shyam20433/LEETCODE/tree/master/0213-house-robber-ii) |
 | [0392-is-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0392-is-subsequence) |
+| [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
 | [0516-longest-palindromic-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
 | [0583-delete-operation-for-two-strings](https://github.com/shyam20433/LEETCODE/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/shyam20433/LEETCODE/tree/master/0647-palindromic-substrings) |
@@ -476,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/shyam20433/LEETCODE/tree/master/0062-unique-paths) |
+| [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
 ## Eulerian Circuit
 |  |
 | ------- |
