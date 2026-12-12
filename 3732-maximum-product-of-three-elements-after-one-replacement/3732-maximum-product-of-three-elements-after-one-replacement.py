@@ -1,5 +1,13 @@
 class Solution:
     def maxProduct(self, nums: List[int]) -> int:
-        nums=sorted([abs(i) for i in nums])
-        return nums[-1]*nums[-2]*10**5
+        first=0
+        second=0
+        for num in nums:
+            num=abs(num)
+            if num>first:
+                second=first
+                first=num
+            elif num>second:
+                second=num
+        return first*second*10**5
         
