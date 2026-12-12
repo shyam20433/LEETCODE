@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shyam20433/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/shyam20433/LEETCODE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/shyam20433/LEETCODE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/shyam20433/LEETCODE/tree/master/0018-4sum) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0012-integer-to-roman](https://github.com/shyam20433/LEETCODE/tree/master/0012-integer-to-roman) |
+| [0014-longest-common-prefix](https://github.com/shyam20433/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/shyam20433/LEETCODE/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0032-longest-valid-parentheses](https://github.com/shyam20433/LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [0068-text-justification](https://github.com/shyam20433/LEETCODE/tree/master/0068-text-justification) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shyam20433/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/shyam20433/LEETCODE/tree/master/0139-word-break) |
 ## Memoization
 |  |
