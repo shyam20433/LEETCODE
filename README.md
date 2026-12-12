@@ -125,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/shyam20433/LEETCODE/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/shyam20433/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/shyam20433/LEETCODE/tree/master/0204-count-primes) |
+| [0231-power-of-two](https://github.com/shyam20433/LEETCODE/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/shyam20433/LEETCODE/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shyam20433/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0137-single-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0137-single-number-ii) |
+| [0231-power-of-two](https://github.com/shyam20433/LEETCODE/tree/master/0231-power-of-two) |
 | [0389-find-the-difference](https://github.com/shyam20433/LEETCODE/tree/master/0389-find-the-difference) |
 | [0832-flipping-an-image](https://github.com/shyam20433/LEETCODE/tree/master/0832-flipping-an-image) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shyam20433/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
@@ -519,6 +521,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/shyam20433/LEETCODE/tree/master/0143-reorder-list) |
+| [0231-power-of-two](https://github.com/shyam20433/LEETCODE/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/shyam20433/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0326-power-of-three](https://github.com/shyam20433/LEETCODE/tree/master/0326-power-of-three) |
 | [0394-decode-string](https://github.com/shyam20433/LEETCODE/tree/master/0394-decode-string) |
