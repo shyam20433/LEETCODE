@@ -1,57 +1,33 @@
 class Solution:
-    def ladderLength(self, beginWord: str, endWord: str, wordList: list[str]) -> int:
+    def ladderLength(self, st: str, ed: str, wordList: list[str]) -> int:
+        wordList.append(st)
+        allwords=list(wordList)
         wordList=set(wordList)
-        if endWord not in wordList:
+        if ed not in wordList:
             return 0
-        wordList.add(beginWord)
-        all_words=list(wordList)
-        
-        def isConnected(word1,word2):
-            count=0
-            for i in range(len(word1)):
-                if word1[i]!=word2[i]:
-                    if count>0:return False
-                    count+=1
-            return True
-        # O(n*2.l) too slow
-        # for i in range(len(all_words)):
-        #     for j in range(i+1,len(all_words)):
-        #         word1=all_words[i]
-        #         word2=all_words[j]
-                
-        #         if isConnected(word1,word2):
-        #             adj[word2].append(word1)
-        #             adj[word1].append(word2)
 
-        #O(n.l.26)
         adj=defaultdict(list)
-        for word in all_words:
-            for i in range(len(word)):
-                curr=word[i]
-                for char in  'abcdefghijklmnopqrstuvwxyz':
-                    if char ==curr:
-                        continue
-                    next_word=word[:i]+char+word[i+1:]
-                    if next_word in wordList:
-                        adj[word].append(next_word)
-        #shortest path for bfs
-        queue=deque()
+        for words in allwords:
+            for i in range(len(words)):
+                for c in "qwertyuiopasdfghjklzxcvbnm":
+                    if words[i]==c:continue
+                    nextWord=words[:i]+c+words[i+1:]
+
+                    if nextWord in wordList:
+                        adj[words].append(nextWord)
         visited=set()
-        visited.add(beginWord)
-        queue.append(beginWord)
+        queue=deque()
+        visited.add(st)
+        queue.append(st)
         level=0
         while queue:
             level+=1
             for _ in range(len(queue)):
                 node=queue.popleft()
-                
+                if node==ed:
+                    return level
                 for neigh in adj[node]:
-                    if neigh==endWord:
-                        return level+1
                     if neigh not in visited:
                         visited.add(node)
                         queue.append(neigh)
         return 0
-            
-        
-        
