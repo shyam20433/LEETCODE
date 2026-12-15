@@ -171,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/shyam20433/LEETCODE/tree/master/0819-most-common-word) |
 | [0824-goat-latin](https://github.com/shyam20433/LEETCODE/tree/master/0824-goat-latin) |
 | [0929-unique-email-addresses](https://github.com/shyam20433/LEETCODE/tree/master/0929-unique-email-addresses) |
+| [1143-longest-common-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1169-invalid-transactions](https://github.com/shyam20433/LEETCODE/tree/master/1169-invalid-transactions) |
 | [1202-smallest-string-with-swaps](https://github.com/shyam20433/LEETCODE/tree/master/1202-smallest-string-with-swaps) |
 | [1286-iterator-for-combination](https://github.com/shyam20433/LEETCODE/tree/master/1286-iterator-for-combination) |
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0583-delete-operation-for-two-strings](https://github.com/shyam20433/LEETCODE/tree/master/0583-delete-operation-for-two-strings) |
 | [0647-palindromic-substrings](https://github.com/shyam20433/LEETCODE/tree/master/0647-palindromic-substrings) |
 | [0983-minimum-cost-for-tickets](https://github.com/shyam20433/LEETCODE/tree/master/0983-minimum-cost-for-tickets) |
+| [1143-longest-common-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/1143-longest-common-subsequence) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/shyam20433/LEETCODE/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/shyam20433/LEETCODE/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3954-sum-of-compatible-numbers-in-range-i](https://github.com/shyam20433/LEETCODE/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
@@ -518,6 +520,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/shyam20433/LEETCODE/tree/master/0583-delete-operation-for-two-strings) |
+| [1143-longest-common-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/1143-longest-common-subsequence) |
 ## Recursion
 |  |
 | ------- |
