@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/shyam20433/LEETCODE/tree/master/0139-word-break) |
 | [0160-intersection-of-two-linked-lists](https://github.com/shyam20433/LEETCODE/tree/master/0160-intersection-of-two-linked-lists) |
 | [0242-valid-anagram](https://github.com/shyam20433/LEETCODE/tree/master/0242-valid-anagram) |
+| [0264-ugly-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0389-find-the-difference](https://github.com/shyam20433/LEETCODE/tree/master/0389-find-the-difference) |
 | [0433-minimum-genetic-mutation](https://github.com/shyam20433/LEETCODE/tree/master/0433-minimum-genetic-mutation) |
 | [0599-minimum-index-sum-of-two-lists](https://github.com/shyam20433/LEETCODE/tree/master/0599-minimum-index-sum-of-two-lists) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0070-climbing-stairs](https://github.com/shyam20433/LEETCODE/tree/master/0070-climbing-stairs) |
 | [0204-count-primes](https://github.com/shyam20433/LEETCODE/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/shyam20433/LEETCODE/tree/master/0231-power-of-two) |
+| [0264-ugly-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0326-power-of-three](https://github.com/shyam20433/LEETCODE/tree/master/0326-power-of-three) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shyam20433/LEETCODE/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
@@ -233,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/shyam20433/LEETCODE/tree/master/0139-word-break) |
 | [0198-house-robber](https://github.com/shyam20433/LEETCODE/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/shyam20433/LEETCODE/tree/master/0213-house-robber-ii) |
+| [0264-ugly-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [0392-is-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0392-is-subsequence) |
 | [0458-poor-pigs](https://github.com/shyam20433/LEETCODE/tree/master/0458-poor-pigs) |
 | [0516-longest-palindromic-subsequence](https://github.com/shyam20433/LEETCODE/tree/master/0516-longest-palindromic-subsequence) |
@@ -420,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0264-ugly-number-ii](https://github.com/shyam20433/LEETCODE/tree/master/0264-ugly-number-ii) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/shyam20433/LEETCODE/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/shyam20433/LEETCODE/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Design
