@@ -3,7 +3,6 @@ class Solution:
     def minDeletion(self, s: str, k: int) -> int:
         count=Counter(s)
         mini=list(count.values())
-        print(mini)
         heapq.heapify(mini)
         ans=0
         while len(mini)>k:
