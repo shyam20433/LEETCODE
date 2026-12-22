@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/shyam20433/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shyam20433/LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shyam20433/LEETCODE/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shyam20433/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/shyam20433/LEETCODE/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Binary Search
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1859-sorting-the-sentence](https://github.com/shyam20433/LEETCODE/tree/master/1859-sorting-the-sentence) |
 | [2231-largest-number-after-digit-swaps-by-parity](https://github.com/shyam20433/LEETCODE/tree/master/2231-largest-number-after-digit-swaps-by-parity) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/shyam20433/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/shyam20433/LEETCODE/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shyam20433/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/shyam20433/LEETCODE/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/shyam20433/LEETCODE/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/shyam20433/LEETCODE/tree/master/0680-valid-palindrome-ii) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/shyam20433/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/shyam20433/LEETCODE/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/shyam20433/LEETCODE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
@@ -194,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/shyam20433/LEETCODE/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shyam20433/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shyam20433/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/shyam20433/LEETCODE/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3838-weighted-word-mapping](https://github.com/shyam20433/LEETCODE/tree/master/3838-weighted-word-mapping) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shyam20433/LEETCODE/tree/master/3884-first-matching-character-from-both-ends) |
@@ -345,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0819-most-common-word](https://github.com/shyam20433/LEETCODE/tree/master/0819-most-common-word) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/shyam20433/LEETCODE/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Simulation
 |  |
