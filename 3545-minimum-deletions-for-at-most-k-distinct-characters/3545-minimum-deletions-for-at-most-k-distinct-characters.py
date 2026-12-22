@@ -2,7 +2,6 @@ import heapq
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
         count=Counter(s)
-        # count=sorted(count.values())
         mini=list(count.values())
         print(mini)
         heapq.heapify(mini)
