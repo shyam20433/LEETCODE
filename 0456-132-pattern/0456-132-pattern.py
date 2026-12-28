@@ -6,7 +6,7 @@ class Solution:
             curr=nums[i]
             if curr<mini:
                 return True
-            while stack and stack[-1]<nums[i]:
+            while stack and stack[-1]<curr:
                 mini=stack.pop()
             stack.append(curr)
         return False
