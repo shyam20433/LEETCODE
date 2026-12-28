@@ -1,12 +1,13 @@
 class Solution:
     def find132pattern(self, nums: list[int]) -> bool:
-        minimum=float('-inf')
-        stack=[] #2 
-        for i in nums[::-1]:
-            if i<minimum:
+        stack=[]
+        mini=float('inf')
+        for i in range(len(nums)-1,-1,-1):
+            curr=nums[i]
+            if nums[i]>mini:
                 return True
-            while stack and stack[-1]<i:
-                minimum=stack.pop()
-            stack.append(i)
+            while stack and stack[-1]<nums[i]:
+                mini=stack.pop()
+            stack.append(curr)
         return False
         
