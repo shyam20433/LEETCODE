@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/shyam20433/LEETCODE/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/shyam20433/LEETCODE/tree/master/1944-number-of-visible-people-in-a-queue) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shyam20433/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shyam20433/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/shyam20433/LEETCODE/tree/master/2097-valid-arrangement-of-pairs) |
 | [2210-count-hills-and-valleys-in-an-array](https://github.com/shyam20433/LEETCODE/tree/master/2210-count-hills-and-valleys-in-an-array) |
 | [2256-minimum-average-difference](https://github.com/shyam20433/LEETCODE/tree/master/2256-minimum-average-difference) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/shyam20433/LEETCODE/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/shyam20433/LEETCODE/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1805-number-of-different-integers-in-a-string](https://github.com/shyam20433/LEETCODE/tree/master/1805-number-of-different-integers-in-a-string) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shyam20433/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/shyam20433/LEETCODE/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/shyam20433/LEETCODE/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/shyam20433/LEETCODE/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/shyam20433/LEETCODE/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/shyam20433/LEETCODE/tree/master/2000-reverse-prefix-of-word) |
 | [2042-check-if-numbers-are-ascending-in-a-sentence](https://github.com/shyam20433/LEETCODE/tree/master/2042-check-if-numbers-are-ascending-in-a-sentence) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shyam20433/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/shyam20433/LEETCODE/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/shyam20433/LEETCODE/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -356,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0819-most-common-word](https://github.com/shyam20433/LEETCODE/tree/master/0819-most-common-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shyam20433/LEETCODE/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shyam20433/LEETCODE/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/shyam20433/LEETCODE/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Simulation
