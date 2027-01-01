@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/shyam20433/LEETCODE/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/shyam20433/LEETCODE/tree/master/0278-first-bad-version) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/shyam20433/LEETCODE/tree/master/0315-count-of-smaller-numbers-after-self) |
 | [0456-132-pattern](https://github.com/shyam20433/LEETCODE/tree/master/0456-132-pattern) |
 | [0888-fair-candy-swap](https://github.com/shyam20433/LEETCODE/tree/master/0888-fair-candy-swap) |
@@ -578,4 +579,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1503-last-moment-before-all-ants-fall-out-of-a-plank](https://github.com/shyam20433/LEETCODE/tree/master/1503-last-moment-before-all-ants-fall-out-of-a-plank) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/shyam20433/LEETCODE/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
